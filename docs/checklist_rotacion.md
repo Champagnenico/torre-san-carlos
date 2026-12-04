@@ -14,9 +14,9 @@ Periodicidad sugerida: cada 90 días, después de cada demostración, al salir a
 
 | Secreto | Última rotación | Responsable | Próxima rotación |
 |---|---|---|---|
-| Token del nodo (`TOKEN_NODO_TORRE`) | __-__-____ | __________ | 90 días después |
-| Clave de Resend (`RESEND_API_KEY`) | __-__-____ | __________ | 90 días después |
-| Token interno (`ESCALAR_TOKEN`) | __-__-____ | __________ | 90 días después |
+| Token del nodo (`TOKEN_NODO_TORRE`) | 04-12-2026 | Daniel | 90 días después |
+| Clave de Resend (`RESEND_API_KEY`) | 03-12-2026 | Nicolás | 90 días después |
+| Token interno (`ESCALAR_TOKEN`) | 27-11-2026 | Nicolás | 90 días después |
 
 ## Pasos por rotación (copiar este bloque en cada rotación)
 
