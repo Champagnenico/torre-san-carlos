@@ -7,7 +7,7 @@ Periodicidad sugerida: cada 90 días, después de cada demostración, al salir a
 ## Revisión del repositorio
 
 - [x] Código de `main` sin tokens ni claves reales. Revisado el 27-11-2026 (ver sección 2 del procedimiento).
-- [ ] Historial completo de Git revisado con `gitleaks` o `trufflehog`. Fecha: __-__-____ · Responsable: __________ · ¿Hallazgos?: sí / no
+- [x] Historial completo de Git revisado con `gitleaks`. Fecha: 04-12-2026 · Responsable: Nicolás. Resultado: 19 commits, 2 hallazgos, ambos la clave publicable de Supabase (pública por diseño); sin tokens ni claves privadas.
 - [ ] Secret scanning y push protection activados en GitHub. Fecha: __-__-____
 
 ## Rotación pendiente (ambos se mostraron en pruebas)
